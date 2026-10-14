@@ -39,9 +39,13 @@ python3 -m http.server 8000
 
 ## Customize
 
-1. **Your details** — edit the hero, experience, and contact sections in `index.html`.
-   Replace `Your Name`, `your-handle`, and `you@example.com`.
-2. **Projects** — each `<article class="project">` is one card. To add a thumbnail,
+1. **Your details** — already filled in for Shahariar Ahmed (hero, links, contact,
+   footer). Edit `index.html` to change them.
+2. **Experience** — the Experience section is currently commented out in `index.html`
+   (no experience yet) and its nav link is removed. To restore it: remove the opening
+   and closing comment lines around the section, then add back the nav link.
+3. **Tech stack** — shown in the hero as tags. Edit the `.hero__stack-list` items.
+4. **Projects** — each `<article class="project">` is one card. To add a thumbnail,
    drop an image into `assets/projects/` and replace the placeholder:
 
    ```html
@@ -50,7 +54,7 @@ python3 -m http.server 8000
    <!-- to -->
    <div class="project__media"><img src="assets/projects/name.png" alt=""></div>
    ```
-3. **Colors, spacing, type** — edit `css/design-tokens.css`.
+5. **Colors, spacing, type** — edit `css/design-tokens.css`.
 
 ## Structure
 
