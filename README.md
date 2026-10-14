@@ -45,15 +45,9 @@ python3 -m http.server 8000
    (no experience yet) and its nav link is removed. To restore it: remove the opening
    and closing comment lines around the section, then add back the nav link.
 3. **Tech stack** — shown in the hero as tags. Edit the `.hero__stack-list` items.
-4. **Projects** — each `<article class="project">` is one card. To add a thumbnail,
-   drop an image into `assets/projects/` and replace the placeholder:
-
-   ```html
-   <!-- from -->
-   <div class="project__media project__media--placeholder" aria-hidden="true">thumbnail</div>
-   <!-- to -->
-   <div class="project__media"><img src="assets/projects/name.png" alt=""></div>
-   ```
+4. **Projects** — each `<article class="project">` is one card with a description,
+   tech tags, and Live/Source links. Cards are text-only (no thumbnails); to add one
+   later, insert an `<img>` inside the card and restore the `.project__media` styles.
 5. **Colors, spacing, type** — edit `css/design-tokens.css`.
 
 ## Structure
@@ -68,7 +62,7 @@ portfolio-website/
 │   └── main.js             # mobile nav toggle + footer year
 └── assets/
     ├── fonts/              # JetBrains Mono (woff2)
-    └── projects/           # your project thumbnails
+    └── projects/           # unused project images (thumbnails removed)
 ```
 
 ## Deploying

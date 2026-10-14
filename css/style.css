@@ -401,28 +401,6 @@ a:hover {
   transform: translateY(-2px);
 }
 
-.project__media {
-  border: var(--border-width) solid var(--color-border);
-  border-radius: var(--radius-md);
-  background-color: var(--color-primary);
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  margin-bottom: var(--space-4);
-}
-.project__media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.project__media--placeholder {
-  display: grid;
-  place-items: center;
-  color: var(--color-faint);
-  font-size: var(--fs-xs);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-}
-
 .project__head {
   display: flex;
   align-items: baseline;
