@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name — Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name — selected projects, experience, and contact.">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Design language (load first), then layout -->
+  <link rel="stylesheet" href="css/design-tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== Navigation ===================== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="#top">
+        <span class="nav__accent">~/</span>your-name
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        menu
+      </button>
+
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a class="nav__link" href="#experience"><span class="nav__idx">01.</span>experience</a>
+        <a class="nav__link" href="#projects"><span class="nav__idx">02.</span>projects</a>
+        <a class="nav__link" href="#contact"><span class="nav__idx">03.</span>contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== Intro / Hero ===================== -->
+    <section class="section hero" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="hero__prompt">
+          <span class="hero__caret">$</span> whoami
+        </p>
+        <h1 class="hero__name" id="hero-title">Your Name</h1>
+        <p class="hero__tagline">
+          Software developer building small, fast, and considered things for the web.
+        </p>
+        <p class="hero__intro">
+          I work across <strong>front-end</strong> and <strong>tooling</strong>, with a focus on
+          minimal interfaces and dependable systems. Currently open to interesting
+          projects and collaboration.
+        </p>
+        <div class="hero__links">
+          <a href="https://github.com/your-handle" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/in/your-handle" rel="noopener">LinkedIn</a>
+          <a href="mailto:you@example.com">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Experience ===================== -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <span class="section__eyebrow">// experience</span>
+        <h2 class="section__title" id="experience-title">Where I've worked</h2>
+
+        <ol class="experience">
+          <li class="exp">
+            <h3 class="exp__role">Senior Developer <span class="exp__company">@ Company A</span></h3>
+            <p class="exp__period">2023 — Present</p>
+            <p class="exp__summary">
+              Leading front-end architecture for a data-heavy product used by teams daily.
+            </p>
+            <ul class="exp__points">
+              <li>Rebuilt the design system, cutting UI inconsistencies and shipping time.</li>
+              <li>Improved page performance and accessibility across core flows.</li>
+            </ul>
+            <ul class="exp__tags">
+              <li class="tag">TypeScript</li>
+              <li class="tag">CSS</li>
+              <li class="tag">Accessibility</li>
+            </ul>
+          </li>
+
+          <li class="exp">
+            <h3 class="exp__role">Developer <span class="exp__company">@ Company B</span></h3>
+            <p class="exp__period">2021 — 2023</p>
+            <p class="exp__summary">
+              Built and maintained customer-facing features end to end.
+            </p>
+            <ul class="exp__points">
+              <li>Shipped a component library adopted across three products.</li>
+              <li>Automated release tooling and reduced manual deploy steps.</li>
+            </ul>
+            <ul class="exp__tags">
+              <li class="tag">React</li>
+              <li class="tag">Node.js</li>
+              <li class="tag">CI/CD</li>
+            </ul>
+          </li>
+
+          <li class="exp">
+            <h3 class="exp__role">Junior Developer <span class="exp__company">@ Company C</span></h3>
+            <p class="exp__period">2019 — 2021</p>
+            <p class="exp__summary">
+              First role — learned to ship, review, and iterate with a small team.
+            </p>
+            <ul class="exp__points">
+              <li>Contributed to internal tools and the marketing site.</li>
+              <li>Wrote documentation that outlived the project it described.</li>
+            </ul>
+            <ul class="exp__tags">
+              <li class="tag">JavaScript</li>
+              <li class="tag">Python</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== Projects ===================== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <span class="section__eyebrow">// projects</span>
+        <h2 class="section__title" id="projects-title">Selected work</h2>
+
+        <div class="projects">
+          <!-- To use a real image, replace the placeholder <div> with:
+               <div class="project__media"><img src="assets/projects/name.png" alt=""></div> -->
+          <article class="project">
+            <div class="project__media project__media--placeholder" aria-hidden="true">thumbnail</div>
+            <div class="project__head">
+              <h3 class="project__title">Project One</h3>
+              <span class="project__year">2026</span>
+            </div>
+            <p class="project__desc">
+              A short, plain-language summary of what the project does and why it exists.
+            </p>
+            <ul class="project__tags">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" rel="noopener">Live</a>
+              <a href="#" rel="noopener">Source</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__media project__media--placeholder" aria-hidden="true">thumbnail</div>
+            <div class="project__head">
+              <h3 class="project__title">Project Two</h3>
+              <span class="project__year">2025</span>
+            </div>
+            <p class="project__desc">
+              Describe the problem, your approach, and the result in one or two sentences.
+            </p>
+            <ul class="project__tags">
+              <li class="tag">Python</li>
+              <li class="tag">CLI</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" rel="noopener">Live</a>
+              <a href="#" rel="noopener">Source</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__media project__media--placeholder" aria-hidden="true">thumbnail</div>
+            <div class="project__head">
+              <h3 class="project__title">Project Three</h3>
+              <span class="project__year">2024</span>
+            </div>
+            <p class="project__desc">
+              Keep it honest and specific — what it is, not a pile of buzzwords.
+            </p>
+            <ul class="project__tags">
+              <li class="tag">TypeScript</li>
+              <li class="tag">Tooling</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" rel="noopener">Live</a>
+              <a href="#" rel="noopener">Source</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Contact ===================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <span class="section__eyebrow">// contact</span>
+        <h2 class="section__title" id="contact-title">Get in touch</h2>
+
+        <p class="contact__lead">
+          Have a project, a role, or just a question? Email is the best way to reach me —
+          I usually reply within a day or two.
+        </p>
+
+        <a class="contact__email" href="mailto:you@example.com">you@example.com</a>
+
+        <div class="contact__socials">
+          <a href="https://github.com/your-handle" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/in/your-handle" rel="noopener">LinkedIn</a>
+          <a href="https://x.com/your-handle" rel="noopener">X</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>&copy; <span id="year">2026</span> Your Name. All rights reserved.</span>
+      <span>Built with plain HTML, CSS &amp; JS.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
