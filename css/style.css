@@ -261,11 +261,30 @@ a:hover {
 .hero__intro {
   color: var(--color-muted);
   max-width: 62ch;
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--space-5);
 }
 .hero__intro strong {
   color: var(--color-text);
   font-weight: var(--fw-medium);
+}
+
+.hero__stack {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+.hero__stack-label {
+  color: var(--color-faint);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+.hero__stack-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
 }
 
 .hero__links {
