@@ -6,14 +6,14 @@
    style.css must reference these variables instead of raw values.
 
    Palette:
-     primary  oklch(21.6% 0.006 56.043)   near-black, warm — page background
+     primary  oklch(14.7% 0.004 49.25)   near-black, warm — page background
      text     oklch(100% 0 0)             white — body copy
      accent   oklch(68.5% 0.169 237.323)  blue — links, hover, tags, focus
    ========================================================================== */
 
 :root {
   /* --- Color: brand ------------------------------------------------------ */
-  --color-primary: oklch(21.6% 0.006 56.043);
+  --color-primary: oklch(14.7% 0.004 49.25);
   --color-accent: oklch(68.5% 0.169 237.323);
   --color-text: oklch(100% 0 0);
 
@@ -25,7 +25,7 @@
   --color-border: oklch(34% 0.008 56.043);         /* subtle dividers         */
   --color-border-strong: oklch(44% 0.01 56.043);   /* hovered dividers        */
   --color-accent-soft: oklch(68.5% 0.169 237.323 / 0.14); /* accent wash      */
-  --color-on-accent: oklch(21.6% 0.006 56.043);    /* text on accent fills    */
+  --color-on-accent: oklch(14.7% 0.004 49.25);    /* text on accent fills    */
 
   /* --- Typography: families --------------------------------------------- */
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo,
@@ -75,7 +75,7 @@
   --shadow-md: 0 6px 24px oklch(0% 0 0 / 0.35);
 
   /* --- Layout ------------------------------------------------------------ */
-  --container-max: 72rem;   /* 1152px content width */
+  --container-max: 80rem;   /* 1280px content width */
   --container-pad: var(--space-5);
   --nav-height: 3.5rem;
   --section-gap: var(--space-9);

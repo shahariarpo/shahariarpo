@@ -1,6 +1,6 @@
 # Portfolio Website
 
-A minimal, single-page portfolio built with **plain HTML, CSS, and JavaScript** —
+A minimal, single-page portfolio built with **plain HTML, CSS, and JavaScript**
 no build step, no dependencies, no trackers.
 
 Sections: **Intro → Experience → Projects → Contact**
@@ -19,7 +19,8 @@ Core palette:
 | `--color-text` | `oklch(100% 0 0)` | body text (white) |
 | `--color-accent` | `oklch(68.5% 0.169 237.323)` | links, hover, tags, focus |
 
-Type is **JetBrains Mono** sitewide, self-hosted from `assets/fonts/`.
+Type is **JetBrains Mono** sitewide, loaded from
+[Google Fonts](https://fonts.google.com/specimen/JetBrains+Mono).
 No gradients are used anywhere.
 
 ## Run locally
@@ -61,7 +62,6 @@ portfolio-website/
 ├── js/
 │   └── main.js             # mobile nav toggle + footer year
 └── assets/
-    ├── fonts/              # JetBrains Mono (woff2)
     └── projects/           # unused project images (thumbnails removed)
 ```
 

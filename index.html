@@ -3,10 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shahariar Ahmed — Developer Portfolio</title>
+  <title>Shahariar Ahmed</title>
   <meta name="description" content="Portfolio of Shahariar Ahmed — selected projects and contact.">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: JetBrains Mono, served by Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
 
   <!-- Design language (load first), then layout -->
   <link rel="stylesheet" href="css/design-tokens.css">
@@ -19,7 +24,7 @@
   <header class="nav">
     <div class="container nav__inner">
       <a class="nav__brand" href="#top">
-        <span class="nav__accent">~/</span>shahariar
+        <span class="nav__accent">~/</span>arpo
       </a>
 
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">
@@ -28,7 +33,8 @@
 
       <nav class="nav__links" id="nav-links" aria-label="Primary">
         <a class="nav__link" href="#projects"><span class="nav__idx">01.</span>projects</a>
-        <a class="nav__link" href="#contact"><span class="nav__idx">02.</span>contact</a>
+        <a class="nav__link" href="#experience"><span class="nav__idx">02.</span>experience</a>
+        <a class="nav__link" href="#contact"><span class="nav__idx">03.</span>contact</a>
       </nav>
     </div>
   </header>
@@ -41,14 +47,18 @@
           <span class="hero__caret">$</span> whoami
         </p>
         <h1 class="hero__name" id="hero-title">Shahariar Ahmed</h1>
+        <span class="hero__location">
+          <svg class="hero__location-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+          </svg>
+          Dhaka, Bangladesh
+        </span>
         <p class="hero__tagline">
-          Software developer pursuing machine learning.
+          Software developer.
         </p>
         <p class="hero__intro">
-          I'm currently focused on <strong>machine learning</strong> — building systems
-          that learn patterns from data instead of following fixed rules, so they can
-          predict, recommend, and classify on their own. I enjoy taking a raw dataset
-          and turning it into something genuinely useful.
+          I'm currently focused on <strong>machine learning</strong> and exploring how computers can learn from data to make predictions and find patterns. 
+          I enjoy working with raw data, figuring out what it tells us, and turning it into something practical and useful.
         </p>
 
         <div class="hero__stack">
@@ -70,10 +80,6 @@
       </div>
     </section>
 
-    <!-- ===================== Experience (commented out — no experience yet)
-         To restore: delete this opening comment and the matching closing
-         comment line at the end of the section, then re-add the nav link.
-    =====================================================================
     <section class="section" id="experience" aria-labelledby="experience-title">
       <div class="container">
         <span class="section__eyebrow">// experience</span>
@@ -81,58 +87,25 @@
 
         <ol class="experience">
           <li class="exp">
-            <h3 class="exp__role">Senior Developer <span class="exp__company">@ Company A</span></h3>
-            <p class="exp__period">2023 — Present</p>
+            <h3 class="exp__role">Web Developer <a href="https://rtcbd.net/" class="exp__company">@ RTC Engineering</a></h3>
+            <p class="exp__period">2025 — 2026</p>
             <p class="exp__summary">
-              Leading front-end architecture for a data-heavy product used by teams daily.
+              Designed and built the corporate website for an industrial electrical engineering company based in Dhaka.
             </p>
             <ul class="exp__points">
-              <li>Rebuilt the design system, cutting UI inconsistencies and shipping time.</li>
-              <li>Improved page performance and accessibility across core flows.</li>
+              <li>Built a five-page responsive site (Home, Company, Brands, Products, Contact) using Betheme and BeBuilder</li>
+              <li>Created a brand showcase featuring partners such as Schneider, ABB, Siemens and Mitsubishi</li>
+              <li>Added a hero slider and a client testimonials section, and set up a contact flow for sales enquiries</li>
             </ul>
             <ul class="exp__tags">
-              <li class="tag">TypeScript</li>
-              <li class="tag">CSS</li>
-              <li class="tag">Accessibility</li>
-            </ul>
-          </li>
-
-          <li class="exp">
-            <h3 class="exp__role">Developer <span class="exp__company">@ Company B</span></h3>
-            <p class="exp__period">2021 — 2023</p>
-            <p class="exp__summary">
-              Built and maintained customer-facing features end to end.
-            </p>
-            <ul class="exp__points">
-              <li>Shipped a component library adopted across three products.</li>
-              <li>Automated release tooling and reduced manual deploy steps.</li>
-            </ul>
-            <ul class="exp__tags">
-              <li class="tag">React</li>
-              <li class="tag">Node.js</li>
-              <li class="tag">CI/CD</li>
-            </ul>
-          </li>
-
-          <li class="exp">
-            <h3 class="exp__role">Junior Developer <span class="exp__company">@ Company C</span></h3>
-            <p class="exp__period">2019 — 2021</p>
-            <p class="exp__summary">
-              First role — learned to ship, review, and iterate with a small team.
-            </p>
-            <ul class="exp__points">
-              <li>Contributed to internal tools and the marketing site.</li>
-              <li>Wrote documentation that outlived the project it described.</li>
-            </ul>
-            <ul class="exp__tags">
-              <li class="tag">JavaScript</li>
-              <li class="tag">Python</li>
+              <li class="tag">WordPress</li>
+              <li class="tag">Betheme</li>
+              <li class="tag">BeBuilder</li>
             </ul>
           </li>
         </ol>
       </div>
     </section>
-    ===================== /Experience ===================== -->
 
     <!-- ===================== Projects ===================== -->
     <section class="section" id="projects" aria-labelledby="projects-title">
@@ -150,12 +123,30 @@
               with posters pulled from the TMDB API.
             </p>
             <ul class="project__tags">
-              <li class="tag">Jupyter Notebook</li>
               <li class="tag">Python</li>
+              <li class="tag">SciKit-Learn</li>
             </ul>
             <div class="project__links">
               <a href="https://movie-recommendation-system-shahariar.streamlit.app/" rel="noopener">Live</a>
               <a href="https://github.com/shahariarpo/Movie-Recommendation-System" rel="noopener">Source</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__head">
+              <h3 class="project__title">URL-Shortener API</h3>
+            </div>
+            <p class="project__desc">
+              Shorten URLs, track clicks. A small FastAPI + SQLite REST API with CRUD, validation and redirects.
+            </p>
+            <ul class="project__tags">
+              <li class="tag">Python</li>
+              <li class="tag">FastAPI</li>
+              <li class="tag">Uvicorn</li>
+              <li class="tag">SQLite</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/shahariarpo/URL-Shortener" rel="noopener">Source</a>
             </div>
           </article>
 
@@ -188,11 +179,11 @@
         <h2 class="section__title" id="contact-title">Get in touch</h2>
 
         <p class="contact__lead">
-          Have a project, a role, or just a question? Email is the best way to reach me —
+          Have a project, a role, or just a question? Email is the best way to reach me.
           I usually reply within a day or two.
         </p>
 
-        <a class="contact__email" href="mailto:shahariar.arpo@gmail.com">Email me</a>
+        <a class="contact__email" href="mailto:shahariar.arpo@gmail.com">Email</a>
 
         <div class="contact__socials">
           <a href="https://github.com/shahariarpo" rel="noopener">GitHub</a>
