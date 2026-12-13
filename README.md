@@ -1,4 +1,4 @@
-# Hi, I'm Shahariar 👋
+# Hi, I'm Shahariar
 
 Developer based in Dhaka, Bangladesh.
 
