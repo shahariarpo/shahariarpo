@@ -1,72 +1,19 @@
-# Portfolio Website
+# Hi, I'm Shahariar Ahmed
 
-A minimal, single-page portfolio built with **plain HTML, CSS, and JavaScript**
-no build step, no dependencies, no trackers.
+Developer based in Dhaka, Bangladesh.
 
-Sections: **Intro → Experience → Projects → Contact**
+I enjoy building practical software, exploring new technologies, and turning ideas into working projects. I'm particularly interested in backend development and machine learning.
 
-## Design language
+### Featured Projects
 
-All visual decisions live in one file: [`css/design-tokens.css`](css/design-tokens.css).
-`css/style.css` only ever references those tokens (`var(--…)`), never raw values, so
-you can retune the entire site's look by editing the token file.
+- **[LeafKit](https://github.com/shahariarpo/LeafKit)** — A fast, fully offline desktop PDF toolkit.
+- **[URL Shortener](https://github.com/shahariarpo/URL-Shortener)** — A REST API built with FastAPI and SQLite.
+- **[Movie Recommendation System](https://github.com/shahariarpo/Movie-Recommendation-System)** — A content-based movie recommendation project.
 
-Core palette:
+### Technologies
 
-| Token | Value | Role |
-| --- | --- | --- |
-| `--color-primary` | `oklch(21.6% 0.006 56.043)` | page background |
-| `--color-text` | `oklch(100% 0 0)` | body text (white) |
-| `--color-accent` | `oklch(68.5% 0.169 237.323)` | links, hover, tags, focus |
+Python · Java · JavaScript · React · FastAPI · SQLite
 
-Type is **JetBrains Mono** sitewide, loaded from
-[Google Fonts](https://fonts.google.com/specimen/JetBrains+Mono).
-No gradients are used anywhere.
+### Find me
 
-## Run locally
-
-No tooling required — just open the file:
-
-```sh
-xdg-open index.html      # or: open index.html on macOS
-```
-
-Or serve it over HTTP (recommended, so relative paths behave exactly like production):
-
-```sh
-python3 -m http.server 8000
-# then visit http://localhost:8000
-```
-
-## Customize
-
-1. **Your details** — already filled in for Shahariar Ahmed (hero, links, contact,
-   footer). Edit `index.html` to change them.
-2. **Experience** — the Experience section is currently commented out in `index.html`
-   (no experience yet) and its nav link is removed. To restore it: remove the opening
-   and closing comment lines around the section, then add back the nav link.
-3. **Tech stack** — shown in the hero as tags. Edit the `.hero__stack-list` items.
-4. **Projects** — each `<article class="project">` is one card with a description,
-   tech tags, and Live/Source links. Cards are text-only (no thumbnails); to add one
-   later, insert an `<img>` inside the card and restore the `.project__media` styles.
-5. **Colors, spacing, type** — edit `css/design-tokens.css`.
-
-## Structure
-
-```
-portfolio-website/
-├── index.html              # the whole site
-├── css/
-│   ├── design-tokens.css   # design language — single source of truth
-│   └── style.css           # layout & components
-├── js/
-│   └── main.js             # mobile nav toggle + footer year
-└── assets/
-    └── projects/           # unused project images (thumbnails removed)
-```
-
-## Deploying
-
-It's static, so any host works. For **GitHub Pages**, push this folder to a repo and
-enable Pages (Settings → Pages → deploy from a branch). The site will be served from
-`index.html` with no configuration.
+[LinkedIn](https://www.linkedin.com/in/shahariar-arpo/)
