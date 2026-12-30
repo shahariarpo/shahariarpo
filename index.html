@@ -11,7 +11,7 @@
   <!-- Fonts: JetBrains Mono, served by Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap">
 
   <!-- Design language (load first), then layout -->
   <link rel="stylesheet" href="css/design-tokens.css">
@@ -32,8 +32,8 @@
       </button>
 
       <nav class="nav__links" id="nav-links" aria-label="Primary">
-        <a class="nav__link" href="#projects"><span class="nav__idx">01.</span>projects</a>
-        <a class="nav__link" href="#experience"><span class="nav__idx">02.</span>experience</a>
+        <a class="nav__link" href="#experience"><span class="nav__idx">01.</span>experience</a>
+        <a class="nav__link" href="#projects"><span class="nav__idx">02.</span>projects</a>
         <a class="nav__link" href="#contact"><span class="nav__idx">03.</span>contact</a>
       </nav>
     </div>
@@ -44,7 +44,7 @@
     <section class="section hero" id="top" aria-labelledby="hero-title">
       <div class="container">
         <p class="hero__prompt">
-          <span class="hero__caret">$</span> whoami
+          <span class="hero__caret">$</span> hi, i'm
         </p>
         <h1 class="hero__name" id="hero-title">Shahariar Ahmed</h1>
         <span class="hero__location">
@@ -53,16 +53,14 @@
           </svg>
           Dhaka, Bangladesh
         </span>
-        <p class="hero__tagline">
-          Software developer.
-        </p>
+        <p class="hero__tagline">Software developer</p>
         <p class="hero__intro">
-          I'm currently focused on <strong>machine learning</strong> and exploring how computers can learn from data to make predictions and find patterns. 
+          I'm currently focused on <strong>machine learning</strong> and exploring how computers can learn from data to make predictions and find patterns.
           I enjoy working with raw data, figuring out what it tells us, and turning it into something practical and useful.
         </p>
 
         <div class="hero__stack">
-          <span class="hero__stack-label">tech stack</span>
+          <span class="hero__stack-label">Tech stack</span>
           <ul class="hero__stack-list">
             <li class="tag">Python</li>
             <li class="tag">Java</li>
@@ -73,9 +71,25 @@
         </div>
 
         <div class="hero__links">
+          <a class="btn--primary" href="mailto:shahariar.arpo@gmail.com">Email</a>
           <a href="https://github.com/shahariarpo" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/shahariar-arpo/" rel="noopener">LinkedIn</a>
-          <a href="mailto:shahariar.arpo@gmail.com">Email</a>
+        </div>
+
+        <div class="hero__preview">
+          <div class="preview">
+            <div class="preview__bar">
+              <span class="preview__dot"></span>
+              <span class="preview__title">fish</span>
+            </div>
+            <pre class="preview__body"><code><span class="preview__cmd">❯ ls work</span>
+movie-recommendation-system
+url-shortener
+steam-replica
+leafkit
+<span class="preview__cmd">❯ cat work/leafkit</span>
+Fast, fully offline desktop PDF toolkit
+</code></pre>
+          </div>
         </div>
       </div>
     </section>
@@ -88,7 +102,7 @@
         <ol class="experience">
           <li class="exp">
             <h3 class="exp__role">Web Developer <a href="https://rtcbd.net/" class="exp__company">@ RTC Engineering</a></h3>
-            <p class="exp__period">2025 — 2026</p>
+            <p class="exp__period">2024 — 2026</p>
             <p class="exp__summary">
               Designed and built the corporate website for an industrial electrical engineering company based in Dhaka.
             </p>
@@ -166,6 +180,23 @@
             <div class="project__links">
               <a href="https://steam-replica-alpha.vercel.app" rel="noopener">Live</a>
               <a href="https://github.com/shahariarpo/Steam-Replica" rel="noopener">Source</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__head">
+              <h3 class="project__title">LeafKit</h3>
+            </div>
+            <p class="project__desc">
+              Fast, fully offline desktop PDF toolkit
+            </p>
+            <ul class="project__tags">
+              <li class="tag">Python</li>
+              <li class="tag">PySide6</li>
+              <li class="tag">pikepdf</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/shahariarpo/LeafKit" rel="noopener">Source</a>
             </div>
           </article>
         </div>

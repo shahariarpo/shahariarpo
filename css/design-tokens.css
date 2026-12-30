@@ -21,7 +21,7 @@
   --color-surface: oklch(26% 0.006 56.043);        /* raised panels / cards   */
   --color-surface-hover: oklch(30% 0.008 56.043);  /* card hover              */
   --color-muted: oklch(72% 0.008 56.043);          /* secondary text          */
-  --color-faint: oklch(52% 0.008 56.043);          /* captions / meta         */
+  --color-faint: oklch(62% 0.006 56.043);          /* captions / meta (4.5:1+ on primary) */
   --color-border: oklch(34% 0.008 56.043);         /* subtle dividers         */
   --color-border-strong: oklch(44% 0.01 56.043);   /* hovered dividers        */
   --color-accent-soft: oklch(68.5% 0.169 237.323 / 0.14); /* accent wash      */
@@ -45,7 +45,6 @@
   /* --- Typography: weights & leading ------------------------------------ */
   --fw-regular: 400;
   --fw-medium: 500;
-  --fw-bold: 700;
   --lh-tight: 1.15;
   --lh-snug: 1.35;
   --lh-base: 1.65;
