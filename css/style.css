@@ -279,21 +279,9 @@ a:hover {
 .hero__links {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-4);
+  align-items: center;
+  gap: var(--space-3);
   margin-bottom: var(--space-7);
-}
-.hero__links a {
-  font-size: var(--fs-sm);
-  border-bottom: var(--border-width) solid var(--color-border);
-  padding-bottom: 2px;
-}
-.hero__links a:hover {
-  border-bottom-color: var(--color-accent);
-  text-decoration: none;
-}
-.hero__links .btn--primary {
-  border-bottom: 0;
-  padding: var(--space-3) var(--space-5);
 }
 
 /* --- Primary button ----------------------------------------------------- */
@@ -308,7 +296,7 @@ a:hover {
   border-radius: var(--radius-md);
   font-size: var(--fs-sm);
   font-weight: var(--fw-medium);
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-2) var(--space-4);
   text-decoration: none;
   cursor: pointer;
   transition: background-color var(--dur-fast) var(--ease),
@@ -496,6 +484,8 @@ a:hover {
   font-family: inherit;
   font-size: var(--fs-sm);
   line-height: var(--lh-snug);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 .preview__body code {
   font: inherit;
