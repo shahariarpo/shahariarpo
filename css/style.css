@@ -280,33 +280,17 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--space-4);
   margin-bottom: var(--space-7);
 }
-
-/* --- Primary button ----------------------------------------------------- */
-.btn--primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-2);
-  background-color: var(--color-text);
-  color: var(--color-primary);
-  border: 0;
-  border-radius: var(--radius-md);
+.hero__links a {
+  color: var(--color-accent);
   font-size: var(--fs-sm);
-  font-weight: var(--fw-medium);
-  padding: var(--space-2) var(--space-4);
+  font-weight: var(--fw-bold);
   text-decoration: none;
-  cursor: pointer;
-  transition: background-color var(--dur-fast) var(--ease),
-    opacity var(--dur-fast) var(--ease);
 }
-.btn--primary:hover {
-  opacity: 0.9;
-}
-.btn--primary:active {
-  transform: scale(0.97);
+.hero__links a:hover {
+  text-decoration: underline;
 }
 
 /* --- Experience --------------------------------------------------------- */
