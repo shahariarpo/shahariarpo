@@ -27,6 +27,12 @@
   --color-accent-soft: oklch(68.5% 0.169 237.323 / 0.14); /* accent wash      */
   --color-on-accent: oklch(14.7% 0.004 49.25);    /* text on accent fills    */
 
+  /* --- Color: navigation (frosted glass) ---------------------------------- */
+  /* The page background color (--color-primary) at 45% transparency.
+     Derived with color-mix so it stays in sync if --color-primary changes. */
+  --color-nav-bg: color-mix(in oklch, var(--color-primary) 55%, transparent);
+  --nav-blur: 12px;                               /* navbar backdrop blur    */
+
   /* --- Typography: families --------------------------------------------- */
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo,
     Consolas, "Liberation Mono", monospace;

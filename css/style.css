@@ -120,7 +120,10 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: var(--z-nav);
-  background-color: var(--color-primary);
+  background-color: var(--color-primary); /* fallback if color-mix unsupported */
+  background-color: var(--color-nav-bg);
+  backdrop-filter: blur(var(--nav-blur));
+  -webkit-backdrop-filter: blur(var(--nav-blur));
   border-bottom: var(--border-width) solid var(--color-border);
 }
 
